@@ -1,9 +1,9 @@
 {
- "epostcard_file_date": "2026-11-23",
- "revocation_file_date": "2026-11-17",
+ "epostcard_file_date": "2026-12-07",
+ "revocation_file_date": "2026-12-08",
  "min_year": 2016,
- "orgs": 1261506,
- "with_revocation": 300357,
+ "orgs": 1262856,
+ "with_revocation": 300954,
  "states": [
   "AA",
   "AE",
